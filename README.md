@@ -1,0 +1,2 @@
+# adopisoft-beta
+test release
